@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Calm Within Spa | Haridwar</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Playfair Display (matching signage serif) & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: {
+              DEFAULT: '#0D3318',
+              light: '#174A25',
+              dark: '#081F0E',
+            },
+            cream: {
+              50: '#FDFBF8',
+              100: '#FAF6F0',
+              200: '#F3ECE1',
+              300: '#E7DCCB',
+            },
+            sage: {
+              100: '#E8EFEA',
+              200: '#D2E0D6',
+            },
+            gold: {
+              400: '#C9A96E',
+              500: '#B59150',
+            },
+            whatsapp: {
+              DEFAULT: '#1EBE5D',
+              dark: '#169C4B',
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            'soft': '0 12px 40px -6px rgba(13, 51, 24, 0.14)',
+            'glow': '0 10px 30px -5px rgba(13, 51, 24, 0.28)',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @keyframes rainbowFlow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .full-rainbow-bg {
+      background: linear-gradient(
+        135deg,
+        #FF5F6D 0%,
+        #FF9966 16%,
+        #FFE259 33%,
+        #43E97B 50%,
+        #38F9D7 66%,
+        #4FACFE 83%,
+        #A18CD1 100%
+      );
+      background-size: 300% 300%;
+      animation: rainbowFlow 18s ease infinite;
+    }
+  </style>
+</head>
+<body class="full-rainbow-bg min-h-screen text-forest font-sans antialiased selection:bg-forest selection:text-cream-50 pb-20 md:pb-0">
+
+  <!-- Subtle Translucent Softening Overlay so Rainbow Colors Glow Harmoniously -->
+  <div class="fixed inset-0 -z-10 pointer-events-none bg-white/15 backdrop-blur-[2px]"></div>
+
+  <!-- Top Sticky Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-lg border-b border-forest/15 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-2">
+      <!-- Mini Brand Logo -->
+      <a href="#top" class="flex items-center gap-2.5 group">
+        <div class="w-9 h-9 rounded-full bg-sage-100 border border-forest/15 flex items-center justify-center text-forest group-hover:bg-forest group-hover:text-cream-50 transition-colors">
+          <!-- Custom Lotus SVG matching signage -->
+          <svg class="w-5 h-5" viewBox="0 0 64 40" fill="currentColor" aria-hidden="true">
+            <path d="M32 4C27 13 26 22 32 32C38 22 37 13 32 4Z" />
+            <path d="M21 10C18 18 20 26 29 33C26 24 24 16 21 10Z" />
+            <path d="M43 10C46 18 44 26 35 33C38 24 40 16 43 10Z" />
+            <path d="M10 19C11 26 17 32 27 35C21 29 15 24 10 19Z" />
+            <path d="M54 19C53 26 47 32 37 35C43 29 49 24 54 19Z" />
+          </svg>
+        </div>
+        <div>
+          <span class="font-serif font-extrabold text-lg sm:text-xl tracking-tight text-forest block leading-none">
+            The Calm Within Spa
+          </span>
+          <span class="text-[11px] font-semibold uppercase tracking-widest text-forest/70 hidden sm:block mt-0.5">
+            Haridwar • Holistic Wellness
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-forest/85">
+        <a href="#services" class="hover:text-forest transition-colors">Spa Therapies</a>
+        <a href="#experience" class="hover:text-forest transition-colors">Why Choose Us</a>
+        <a href="#location" class="hover:text-forest transition-colors">Location</a>
+      </nav>
+
+      <!-- Header Quick Action Buttons -->
+      <div class="flex items-center gap-2">
+        <a href="tel:+918126555759"
+           class="inline-flex items-center gap-1.5 bg-forest hover:bg-forest-light text-cream-50 font-bold text-xs sm:text-sm px-3.5 py-2.5 rounded-full shadow-sm transition-all active:scale-95">
+          <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+          </svg>
+          <span>Call Now</span>
+        </a>
+        <a href="https://wa.me/918126555759?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20The%20Calm%20Within%20Spa%20and%20your%20services"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="inline-flex items-center gap-1.5 bg-whatsapp hover:bg-whatsapp-dark text-white font-bold text-xs sm:text-sm px-3.5 py-2.5 rounded-full shadow-sm transition-all active:scale-95">
+          <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.332 4.988L2 22l5.188-1.361a9.93 9.93 0 004.843 1.258h.004c5.515 0 9.969-4.454 9.969-9.969A9.93 9.93 0 0019.08 4.88 9.914 9.914 0 0012.031 2zm5.818 14.129c-.245.691-1.428 1.321-1.976 1.404-.507.077-1.148.109-1.852-.115-.427-.136-.975-.318-1.678-.622-2.953-1.275-4.881-4.248-5.029-4.445-.147-.197-1.201-1.598-1.201-3.048 0-1.45.759-2.163 1.028-2.458.27-.295.589-.369.785-.369.196 0 .392.002.564.01.181.009.424-.069.663.506.245.59.834 2.037.908 2.185.073.147.122.319.024.516-.098.197-.147.319-.294.491-.147.172-.309.384-.441.516-.147.147-.3.306-.129.601.172.295.763 1.258 1.638 2.038 1.126 1.004 2.075 1.315 2.37 1.462.294.148.466.123.638-.074.172-.197.736-.86.932-1.155.196-.295.392-.246.662-.147.27.098 1.717.81 2.011.957.295.148.491.221.564.344.074.123.074.713-.171 1.404z"/>
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section (Inspired Directly by Signage Layout & Atmosphere) -->
+  <section id="top" class="relative overflow-hidden pt-8 pb-14 sm:pt-14 sm:pb-20 px-4 sm:px-6">
+    <!-- Subtle Spa Texture Overlay -->
+    <div class="absolute inset-0 -z-10">
+      <img
+        src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1600&q=80"
+        alt="Relaxing Spa Stones, Candles and Botanical Sanctuary"
+        onerror="this.style.display='none'"
+        class="w-full h-full object-cover object-center opacity-15 mix-blend-soft-light"
+      />
+    </div>
+
+    <div class="max-w-4xl mx-auto">
+      <!-- Frosted Glass Signage-Inspired Centerpiece Card -->
+      <div class="bg-white/92 backdrop-blur-xl border border-white/70 rounded-3xl p-6 sm:p-12 shadow-soft text-center relative overflow-hidden">
+        
+        <!-- Decorative Top Corner Botanical Accent -->
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sage-100 border border-forest/15 text-forest text-xs sm:text-sm font-bold tracking-wide uppercase mb-5">
+          <span class="w-2 h-2 rounded-full bg-forest animate-pulse"></span>
+          Luxury Wellness &amp; Holistic Sanctuary in Haridwar
+        </div>
+
+        <!-- Main Title matching Signage Typography -->
+        <h1 class="font-serif font-extrabold text-4xl sm:text-6xl md:text-7xl text-forest tracking-tight leading-[1.08]">
+          The Calm<br class="sm:hidden" /> Within Spa
+        </h1>
+
+        <!-- Lotus Divider Emblem (Exact Replica of Signage Divider) -->
+        <div class="flex items-center justify-center gap-3 sm:gap-5 my-5 sm:my-7" aria-hidden="true">
+          <div class="h-[2px] w-16 sm:w-32 bg-forest rounded-full"></div>
+          <svg class="w-11 h-7 sm:w-14 sm:h-9 text-forest shrink-0" viewBox="0 0 64 40" fill="currentColor">
+            <path d="M32 3C26.5 13 25.5 23 32 34C38.5 23 37.5 13 32 3Z" />
+            <path d="M20 9C16.5 18 19 27 29 35C25.5 25 23.5 16 20 9Z" />
+            <path d="M44 9C47.5 18 45 27 35 35C38.5 25 40.5 16 44 9Z" />
+            <path d="M8 19C9.5 27 16 33 27 36.5C20.5 30 14 24.5 8 19Z" />
+            <path d="M56 19C54.5 27 48 33 37 36.5C43.5 30 50 24.5 56 19Z" />
+          </svg>
+          <div class="h-[2px] w-16 sm:w-32 bg-forest rounded-full"></div>
+        </div>
+
+        <!-- Calming Tagline -->
+        <p class="max-w-2xl mx-auto text-base sm:text-lg text-forest/85 font-medium leading-relaxed mb-7">
+          Step into peaceful tranquility. Rejuvenate your body, quiet your mind, and restore inner balance with our bespoke aromatherapy, hot stone, and Ayurvedic spa rituals.
+        </p>
+
+        <!-- Bold Highlighted Phone Pill Badge (Matching Signage Pill Design) -->
+        <div class="mb-7 flex justify-center">
+          <a href="tel:+918126555759"
+             aria-label="Call The Calm Within Spa at +91 8126555759"
+             class="group inline-flex items-center justify-center gap-3 sm:gap-4 bg-forest hover:bg-forest-light text-white px-6 sm:px-9 py-3.5 sm:py-4 rounded-full border-2 border-cream-50 shadow-glow transition-all duration-200 hover:-translate-y-0.5 active:scale-95">
+            <svg class="w-6 h-6 sm:w-7 sm:h-7 text-cream-50 shrink-0 group-hover:rotate-12 transition-transform" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+            </svg>
+            <span class="h-6 sm:h-8 w-[1.5px] bg-cream-50/70"></span>
+            <span class="font-extrabold text-xl sm:text-3xl tracking-wide text-white">
+              +91 8126555759
+            </span>
+          </a>
+        </div>
+
+        <!-- Primary Working Action Buttons (Call Now & Ready-Made WhatsApp Chat) -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3.5 sm:gap-4 max-w-xl mx-auto mb-8">
+          <a href="tel:+918126555759"
+             class="flex-1 inline-flex items-center justify-center gap-2.5 bg-forest hover:bg-forest-light text-cream-50 font-extrabold text-base sm:text-lg px-6 py-4 rounded-2xl shadow-md transition-all hover:-translate-y-0.5 active:scale-95">
+            <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+            </svg>
+            <span>Call Now</span>
+          </a>
+
+          <a href="https://wa.me/918126555759?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20The%20Calm%20Within%20Spa%20and%20your%20services"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="flex-1 inline-flex items-center justify-center gap-2.5 bg-whatsapp hover:bg-whatsapp-dark text-white font-extrabold text-base sm:text-lg px-6 py-4 rounded-2xl shadow-md transition-all hover:-translate-y-0.5 active:scale-95">
+            <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.332 4.988L2 22l5.188-1.361a9.93 9.93 0 004.843 1.258h.004c5.515 0 9.969-4.454 9.969-9.969A9.93 9.93 0 0019.08 4.88 9.914 9.914 0 0012.031 2zm5.818 14.129c-.245.691-1.428 1.321-1.976 1.404-.507.077-1.148.109-1.852-.115-.427-.136-.975-.318-1.678-.622-2.953-1.275-4.881-4.248-5.029-4.445-.147-.197-1.201-1.598-1.201-3.048 0-1.45.759-2.163 1.028-2.458.27-.295.589-.369.785-.369.196 0 .392.002.564.01.181.009.424-.069.663.506.245.59.834 2.037.908 2.185.073.147.122.319.024.516-.098.197-.147.319-.294.491-.147.172-.309.384-.441.516-.147.147-.3.306-.129.601.172.295.763 1.258 1.638 2.038 1.126 1.004 2.075 1.315 2.37 1.462.294.148.466.123.638-.074.172-.197.736-.86.932-1.155.196-.295.392-.246.662-.147.27.098 1.717.81 2.011.957.295.148.491.221.564.344.074.123.074.713-.171 1.404z"/>
+            </svg>
+            <span>WhatsApp Chat</span>
+          </a>
+        </div>
+
+        <!-- Signage Location Highlight Box -->
+        <a href="https://www.google.com/maps/search/?api=1&query=Gongotri+Complex+Hardiwar+main+Rd+Chandracharya+Chowk+Ranipur+Mode+Haridwar+Uttarakhand+249401"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="inline-flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 bg-cream-100/95 hover:bg-sage-100 border border-forest/15 rounded-2xl px-5 py-4 text-left transition-colors max-w-2xl mx-auto shadow-sm">
+          <div class="w-10 h-10 rounded-full bg-forest text-cream-50 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/>
+            </svg>
+          </div>
+          <div class="hidden sm:block w-[1.5px] h-10 bg-forest/30"></div>
+          <p class="font-serif font-bold text-sm sm:text-base text-forest text-center sm:text-left leading-snug">
+            Gongotri Complex, Hardiwar main Rd, Chandracharya Chowk Ranipur, Mode, Haridwar, Uttarakhand 249401
+          </p>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Signature Spa Services Section -->
+  <section id="services" class="py-12 sm:py-16 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-12 bg-white/90 backdrop-blur-lg border border-white/60 rounded-3xl p-6 sm:p-8 shadow-soft">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-forest bg-sage-100 px-3.5 py-1.5 rounded-full border border-forest/15">
+          Curated Healing Treatments
+        </span>
+        <h2 class="font-serif font-extrabold text-3xl sm:text-4xl text-forest mt-4">
+          Our Signature Spa Services
+        </h2>
+        <p class="text-forest/85 text-sm sm:text-base mt-2.5 font-medium">
+          Every therapy is personalized to melt away tension, nourish your skin, and awaken a deep sense of inner calm.
+        </p>
+      </div>
+
+      <!-- Responsive Service Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Service 1: Aromatherapy Massage -->
+        <div class="bg-white/92 backdrop-blur-lg border border-white/70 rounded-3xl overflow-hidden shadow-soft flex flex-col justify-between hover:border-forest/40 transition-all group">
+          <div>
+            <div class="h-48 overflow-hidden relative bg-sage-100">
+              <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=800&q=80"
+                   alt="Aromatherapy Essential Oil Massage"
+                   onerror="this.src='https://placehold.co/800x500/E8EFEA/0D2B14?text=Aromatherapy+Massage'"
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <span class="absolute top-3 left-3 bg-cream-50/95 text-forest text-xs font-extrabold px-3 py-1 rounded-full shadow-sm">
+                60 / 90 Mins
+              </span>
+            </div>
+            <div class="p-6">
+              <h3 class="font-serif font-bold text-xl text-forest mb-2">Aromatherapy Relaxation Massage</h3>
+              <p class="text-sm text-forest/80 leading-relaxed">
+                Gentle, flowing strokes paired with warm pure essential oils of lavender, sandalwood, and lemongrass to calm the nervous system and uplift your mood.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-2">
+            <a href="https://wa.me/918126555759?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20The%20Calm%20Within%20Spa%20and%20book%20Aromatherapy%20Relaxation%20Massage"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 bg-sage-100 hover:bg-forest text-forest hover:text-cream-50 font-bold text-sm py-3 px-4 rounded-xl border border-forest/15 transition-colors">
+              <span>Book on WhatsApp</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Service 2: Hot Stone Therapy -->
+        <div class="bg-white/92 backdrop-blur-lg border border-white/70 rounded-3xl overflow-hidden shadow-soft flex flex-col justify-between hover:border-forest/40 transition-all group">
+          <div>
+            <div class="h-48 overflow-hidden relative bg-sage-100">
+              <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=800&q=80"
+                   alt="Warm Basalt Hot Stone Therapy"
+                   onerror="this.src='https://placehold.co/800x500/E8EFEA/0D2B14?text=Hot+Stone+Therapy'"
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <span class="absolute top-3 left-3 bg-cream-50/95 text-forest text-xs font-extrabold px-3 py-1 rounded-full shadow-sm">
+                75 / 90 Mins
+              </span>
+            </div>
+            <div class="p-6">
+              <h3 class="font-serif font-bold text-xl text-forest mb-2">Warm Basalt Hot Stone Therapy</h3>
+              <p class="text-sm text-forest/80 leading-relaxed">
+                Smooth, heated river stones are placed along key energy points to deeply penetrate tight muscles, improve circulation, and induce profound serenity.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-2">
+            <a href="https://wa.me/918126555759?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20The%20Calm%20Within%20Spa%20and%20book%20Warm%20Basalt%20Hot%20Stone%20Therapy"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 bg-sage-100 hover:bg-forest text-forest hover:text-cream-50 font-bold text-sm py-3 px-4 rounded-xl border border-forest/15 transition-colors">
+              <span>Book on WhatsApp</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Service 3: Deep Tissue Stress Relief -->
+        <div class="bg-white/92 backdrop-blur-lg border border-white/70 rounded-3xl overflow-hidden shadow-soft flex flex-col justify-between hover:border-forest/40 transition-all group">
+          <div>
+            <div class="h-48 overflow-hidden relative bg-sage-100">
+              <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=800&q=80"
+                   alt="Deep Tissue Stress Relief Massage"
+                   onerror="this.src='https://placehold.co/800x500/E8EFEA/0D2B14?text=Deep+Tissue+Massage'"
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <span class="absolute top-3 left-3 bg-cream-50/95 text-forest text-xs font-extrabold px-3 py-1 rounded-full shadow-sm">
+                60 / 90 Mins
+              </span>
+            </div>
+            <div class="p-6">
+              <h3 class="font-serif font-bold text-xl text-forest mb-2">Deep Tissue Stress Relief</h3>
+              <p class="text-sm text-forest/80 leading-relaxed">
+                Focused, therapeutic pressure targeting chronic neck, shoulder, and lower-back knots to release built-up physical fatigue and restore flexibility.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-2">
+            <a href="https://wa.me/918126555759?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20The%20Calm%20Within%20Spa%20and%20book%20Deep%20Tissue%20Stress%20Relief"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 bg-sage-100 hover:bg-forest text-forest hover:text-cream-50 font-bold text-sm py-3 px-4 rounded-xl border border-forest/15 transition-colors">
+              <span>Book on WhatsApp</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Service 4: Ayurvedic Rejuvenation -->
+        <div class="bg-white/92 backdrop-blur-lg border border-white/70 rounded-3xl overflow-hidden shadow-soft flex flex-col justify-between hover:border-forest/40 transition-all group">
+          <div>
+            <div class="h-48 overflow-hidden relative bg-sage-100">
+              <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80"
+                   alt="Ayurvedic Herbal Abhyanga Ritual"
+                   onerror="this.src='https://placehold.co/800x500/E8EFEA/0D2B14?text=Ayurvedic+Rejuvenation'"
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <span class="absolute top-3 left-3 bg-cream-50/95 text-forest text-xs font-extrabold px-3 py-1 rounded-full shadow-sm">
+                75 Mins
+              </span>
+            </div>
+            <div class="p-6">
+              <h3 class="font-serif font-bold text-xl text-forest mb-2">Ayurvedic Abhyanga Ritual</h3>
+              <p class="text-sm text-forest/80 leading-relaxed">
+                Traditional warm herbal oil therapy inspired by ancient Indian wellness wisdom to detoxify, nourish skin, and harmonize mind and body.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-2">
+            <a href="https://wa.me/918126555759?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20The%20Calm%20Within%20Spa%20and%20book%20Ayurvedic%20Abhyanga%20Ritual"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 bg-sage-100 hover:bg-forest text-forest hover:text-cream-50 font-bold text-sm py-3 px-4 rounded-xl border border-forest/15 transition-colors">
+              <span>Book on WhatsApp</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Service 5: Herbal Body Polish & Facial -->
+        <div class="bg-white/92 backdrop-blur-lg border border-white/70 rounded-3xl overflow-hidden shadow-soft flex flex-col justify-between hover:border-forest/40 transition-all group">
+          <div>
+            <div class="h-48 overflow-hidden relative bg-sage-100">
+              <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80"
+                   alt="Botanical Glow Facial and Scrub"
+                   onerror="this.src='https://placehold.co/800x500/E8EFEA/0D2B14?text=Botanical+Facial+%26+Scrub'"
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <span class="absolute top-3 left-3 bg-cream-50/95 text-forest text-xs font-extrabold px-3 py-1 rounded-full shadow-sm">
+                60 Mins
+              </span>
+            </div>
+            <div class="p-6">
+              <h3 class="font-serif font-bold text-xl text-forest mb-2">Botanical Glow Facial &amp; Scrub</h3>
+              <p class="text-sm text-forest/80 leading-relaxed">
+                Gentle natural exfoliation and hydrating botanical masks designed to revive dull skin, leaving you radiant, refreshed, and silky smooth.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-2">
+            <a href="https://wa.me/918126555759?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20The%20Calm%20Within%20Spa%20and%20book%20Botanical%20Glow%20Facial%20%26%20Scrub"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 bg-sage-100 hover:bg-forest text-forest hover:text-cream-50 font-bold text-sm py-3 px-4 rounded-xl border border-forest/15 transition-colors">
+              <span>Book on WhatsApp</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Service 6: Royal Serenity Package -->
+        <div class="bg-white/92 backdrop-blur-lg border border-white/70 rounded-3xl overflow-hidden shadow-soft flex flex-col justify-between hover:border-forest/40 transition-all group">
+          <div>
+            <div class="h-48 overflow-hidden relative bg-sage-100">
+              <img src="https://images.unsplash.com/photo-1591343395082-e120087004b4?auto=format&fit=crop&w=800&q=80"
+                   alt="The Calm Within Signature Escape"
+                   onerror="this.src='https://placehold.co/800x500/E8EFEA/0D2B14?text=Signature+Spa+Escape'"
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <span class="absolute top-3 left-3 bg-forest text-cream-50 text-xs font-extrabold px-3 py-1 rounded-full shadow-sm">
+                120 Mins • Bestseller
+              </span>
+            </div>
+            <div class="p-6">
+              <h3 class="font-serif font-bold text-xl text-forest mb-2">The Calm Within Signature Escape</h3>
+              <p class="text-sm text-forest/80 leading-relaxed">
+                Our complete head-to-toe indulgence combining a 60-minute full-body aroma massage, herbal body scrub, steam therapy, and calming head spa.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-2">
+            <a href="https://wa.me/918126555759?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20The%20Calm%20Within%20Spa%20and%20book%20The%20Calm%20Within%20Signature%20Escape"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 bg-sage-100 hover:bg-forest text-forest hover:text-cream-50 font-bold text-sm py-3 px-4 rounded-xl border border-forest/15 transition-colors">
+              <span>Book on WhatsApp</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Wellness Promise / Why Choose Us -->
+  <section id="experience" class="py-12 sm:py-16 px-4 sm:px-6 bg-white/30 backdrop-blur-md border-y border-white/50">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-10 bg-white/90 backdrop-blur-lg border border-white/70 rounded-3xl p-6 shadow-soft">
+        <h2 class="font-serif font-extrabold text-3xl sm:text-4xl text-forest">
+          Crafted for Pure Peace of Mind
+        </h2>
+        <p class="text-forest/85 text-sm sm:text-base mt-2 font-medium">
+          Every detail at The Calm Within Spa is thoughtfully curated for your comfort, privacy, and renewal.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+        <!-- Feature 1 -->
+        <div class="bg-white/92 backdrop-blur-lg border border-white/70 rounded-3xl p-6 text-center shadow-soft">
+          <div class="w-12 h-12 rounded-2xl bg-sage-100 text-forest flex items-center justify-center mx-auto mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+          </div>
+          <h3 class="font-serif font-bold text-lg text-forest mb-1.5">Certified Spa Therapists</h3>
+          <p class="text-sm text-forest/75 leading-relaxed">
+            Skilled, courteous wellness professionals trained in authentic relaxation and therapeutic bodywork techniques.
+          </p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="bg-white/92 backdrop-blur-lg border border-white/70 rounded-3xl p-6 text-center shadow-soft">
+          <div class="w-12 h-12 rounded-2xl bg-sage-100 text-forest flex items-center justify-center mx-auto mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+          </div>
+          <h3 class="font-serif font-bold text-lg text-forest mb-1.5">100% Pure Botanical Oils</h3>
+          <p class="text-sm text-forest/75 leading-relaxed">
+            Skin-nourishing cold-pressed oils and soothing aromatic blends free from harsh chemicals.
+          </p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="bg-white/92 backdrop-blur-lg border border-white/70 rounded-3xl p-6 text-center shadow-soft">
+          <div class="w-12 h-12 rounded-2xl bg-sage-100 text-forest flex items-center justify-center mx-auto mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+            </svg>
+          </div>
+          <h3 class="font-serif font-bold text-lg text-forest mb-1.5">Serene &amp; Hygienic Suites</h3>
+          <p class="text-sm text-forest/75 leading-relaxed">
+            Private, sanitized, softly lit rooms with fresh linens, calming music, and warm hospitality.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visit Us / Contact & Location Card -->
+  <section id="location" class="py-12 sm:py-16 px-4 sm:px-6">
+    <div class="max-w-4xl mx-auto">
+      <div class="bg-white/94 backdrop-blur-xl border border-white/70 rounded-3xl p-6 sm:p-10 shadow-soft">
+        <div class="text-center mb-8">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-forest/70 bg-sage-100 px-3.5 py-1.5 rounded-full">
+            Visit Our Sanctuary
+          </span>
+          <h2 class="font-serif font-extrabold text-3xl sm:text-4xl text-forest mt-3">
+            Book Your Appointment Today
+          </h2>
+          <p class="text-sm sm:text-base text-forest/80 mt-2 font-medium">
+            Call us directly or send a quick message on WhatsApp to reserve your preferred time slot.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+          <!-- Left: Contact Details -->
+          <div class="space-y-5">
+            <!-- Phone Highlight -->
+            <div class="bg-sage-100/70 border border-forest/15 rounded-2xl p-4">
+              <span class="text-xs font-bold uppercase tracking-wider text-forest/70 block mb-1">
+                Direct Booking &amp; Inquiry Number
+              </span>
+              <a href="tel:+918126555759" class="inline-flex items-center gap-2.5 text-2xl sm:text-3xl font-extrabold text-forest hover:text-forest-light transition-colors">
+                <svg class="w-6 h-6 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+                </svg>
+                <span>+91 8126555759</span>
+              </a>
+            </div>
+
+            <!-- Address Highlight -->
+            <div class="bg-cream-200/70 border border-forest/15 rounded-2xl p-4">
+              <span class="text-xs font-bold uppercase tracking-wider text-forest/70 block mb-1">
+                Spa Location Address
+              </span>
+              <div class="flex items-start gap-3">
+                <svg class="w-6 h-6 text-forest shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/>
+                </svg>
+                <p class="font-serif font-bold text-base sm:text-lg text-forest leading-snug">
+                  Gongotri Complex, Hardiwar main Rd, Chandracharya Chowk Ranipur, Mode, Haridwar, Uttarakhand 249401
+                </p>
+              </div>
+            </div>
+
+            <!-- Opening Hours -->
+            <div class="flex items-center gap-3 px-2 text-sm font-semibold text-forest/85">
+              <svg class="w-5 h-5 text-forest shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              <span>Open Daily: 10:00 AM – 9:00 PM</span>
+            </div>
+          </div>
+
+          <!-- Right: Action Buttons Stack -->
+          <div class="flex flex-col gap-3.5 bg-cream-100/90 border border-forest/12 rounded-2xl p-5 sm:p-6">
+            <a href="tel:+918126555759"
+               class="w-full inline-flex items-center justify-center gap-2.5 bg-forest hover:bg-forest-light text-cream-50 font-extrabold text-base sm:text-lg py-4 px-6 rounded-2xl shadow-md transition-all active:scale-95">
+              <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+              </svg>
+              <span>Call +91 8126555759</span>
+            </a>
+
+            <a href="https://wa.me/918126555759?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20The%20Calm%20Within%20Spa%20and%20your%20services"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2.5 bg-whatsapp hover:bg-whatsapp-dark text-white font-extrabold text-base sm:text-lg py-4 px-6 rounded-2xl shadow-md transition-all active:scale-95">
+              <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.332 4.988L2 22l5.188-1.361a9.93 9.93 0 004.843 1.258h.004c5.515 0 9.969-4.454 9.969-9.969A9.93 9.93 0 0019.08 4.88 9.914 9.914 0 0012.031 2zm5.818 14.129c-.245.691-1.428 1.321-1.976 1.404-.507.077-1.148.109-1.852-.115-.427-.136-.975-.318-1.678-.622-2.953-1.275-4.881-4.248-5.029-4.445-.147-.197-1.201-1.598-1.201-3.048 0-1.45.759-2.163 1.028-2.458.27-.295.589-.369.785-.369.196 0 .392.002.564.01.181.009.424-.069.663.506.245.59.834 2.037.908 2.185.073.147.122.319.024.516-.098.197-.147.319-.294.491-.147.172-.309.384-.441.516-.147.147-.3.306-.129.601.172.295.763 1.258 1.638 2.038 1.126 1.004 2.075 1.315 2.37 1.462.294.148.466.123.638-.074.172-.197.736-.86.932-1.155.196-.295.392-.246.662-.147.27.098 1.717.81 2.011.957.295.148.491.221.564.344.074.123.074.713-.171 1.404z"/>
+              </svg>
+              <span>Chat on WhatsApp</span>
+            </a>
+
+            <a href="https://www.google.com/maps/search/?api=1&query=Gongotri+Complex+Hardiwar+main+Rd+Chandracharya+Chowk+Ranipur+Mode+Haridwar+Uttarakhand+249401"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 bg-cream-50 hover:bg-sage-100 text-forest font-bold text-sm sm:text-base py-3.5 px-6 rounded-2xl border border-forest/20 transition-colors">
+              <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+              <span>Open in Google Maps</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-forest text-cream-100 py-10 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div>
+        <div class="font-serif font-bold text-2xl text-cream-50">The Calm Within Spa</div>
+        <p class="text-xs sm:text-sm text-cream-200/80 mt-1">
+          Gongotri Complex, Hardiwar main Rd, Chandracharya Chowk Ranipur, Mode, Haridwar, Uttarakhand 249401
+        </p>
+      </div>
+      <div class="text-sm font-bold text-cream-50">
+        <a href="tel:+918126555759" class="hover:underline">+91 8126555759</a>
+        <p class="text-xs font-normal text-cream-200/70 mt-1">&copy; 2026 The Calm Within Spa. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Fixed Bottom Action Bar (Always accessible Call & WhatsApp buttons on phones) -->
+  <div class="fixed bottom-0 inset-x-0 z-50 md:hidden bg-cream-50/95 backdrop-blur-md border-t border-forest/15 px-3 py-2.5 shadow-[0_-6px_20px_rgba(13,43,20,0.1)]">
+    <div class="grid grid-cols-2 gap-2.5 max-w-md mx-auto">
+      <a href="tel:+918126555759"
+         class="inline-flex items-center justify-center gap-2 bg-forest active:bg-forest-light text-cream-50 font-extrabold text-sm py-3 px-4 rounded-xl shadow-sm">
+        <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+        </svg>
+        <span>Call Now</span>
+      </a>
+      <a href="https://wa.me/918126555759?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20The%20Calm%20Within%20Spa%20and%20your%20services"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="inline-flex items-center justify-center gap-2 bg-whatsapp active:bg-whatsapp-dark text-white font-extrabold text-sm py-3 px-4 rounded-xl shadow-sm">
+        <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.332 4.988L2 22l5.188-1.361a9.93 9.93 0 004.843 1.258h.004c5.515 0 9.969-4.454 9.969-9.969A9.93 9.93 0 0019.08 4.88 9.914 9.914 0 0012.031 2zm5.818 14.129c-.245.691-1.428 1.321-1.976 1.404-.507.077-1.148.109-1.852-.115-.427-.136-.975-.318-1.678-.622-2.953-1.275-4.881-4.248-5.029-4.445-.147-.197-1.201-1.598-1.201-3.048 0-1.45.759-2.163 1.028-2.458.27-.295.589-.369.785-.369.196 0 .392.002.564.01.181.009.424-.069.663.506.245.59.834 2.037.908 2.185.073.147.122.319.024.516-.098.197-.147.319-.294.491-.147.172-.309.384-.441.516-.147.147-.3.306-.129.601.172.295.763 1.258 1.638 2.038 1.126 1.004 2.075 1.315 2.37 1.462.294.148.466.123.638-.074.172-.197.736-.86.932-1.155.196-.295.392-.246.662-.147.27.098 1.717.81 2.011.957.295.148.491.221.564.344.074.123.074.713-.171 1.404z"/>
+        </svg>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+  </div>
+
+</body>
+</html>
